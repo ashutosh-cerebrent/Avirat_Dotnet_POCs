@@ -1,0 +1,6 @@
+@Agenthub.Cron.Worker_HostAddress = http://localhost:5146
+
+GET {{Agenthub.Cron.Worker_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
